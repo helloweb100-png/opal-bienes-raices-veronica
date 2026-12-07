@@ -268,7 +268,7 @@
     if (!canvas || reduced) return;
     const ctx = canvas.getContext('2d');
     if (!ctx) return;
-    const colors = ['243,210,122', '212,166,58', '245,227,179'];
+    const colors = ['245,218,148', '224,179,75', '245,227,179'];
     let w = 0, h = 0, parts = [];
     function size() {
       const r = canvas.getBoundingClientRect();
