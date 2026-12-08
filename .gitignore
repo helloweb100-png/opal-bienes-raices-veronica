@@ -7,3 +7,7 @@ Thumbs.db
 .DS_Store
 *.log
 .cache/
+
+# Material del cliente (chat, capturas, logos originales): no se publica
+cambios/
+whatsapp-image-*.jpg

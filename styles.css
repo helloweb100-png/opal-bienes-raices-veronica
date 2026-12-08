@@ -427,7 +427,7 @@ html.js details.op .ans{grid-template-rows:1fr}
 .info li{display:flex;align-items:center;gap:.9rem;font-size:1.05rem}
 .info .ico{width:26px;height:26px}
 .info a:hover{color:var(--glight)}
-.soc{display:flex;gap:1.4rem}
+.soc{display:flex;flex-wrap:wrap;gap:.8rem 1.1rem}
 .soc a{font-family:var(--fc);font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);border-bottom:1px solid var(--line);padding-bottom:3px;transition:color .3s,border-color .3s}
 .soc a:hover{color:var(--glight);border-color:var(--glight)}
 @property --ang{syntax:'<angle>';inherits:false;initial-value:0deg}
